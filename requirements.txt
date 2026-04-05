@@ -1,0 +1,16 @@
+librosa>=0.10.0
+numpy>=1.24.3,<2.0.0
+scipy>=1.11.1
+soundfile>=0.12.1
+
+openai-whisper
+pydub>=0.25.1
+
+transformers
+torch
+evaluate>=0.4.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+pyAudioAnalysis==0.3.14
+sounddevice>=0.4.5
